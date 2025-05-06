@@ -1,4 +1,4 @@
-# 🗳️ Sistema de Votação
+# 🗳️ Dash e Reports
 
 Sistema de votação online desenvolvido como Trabalho de Graduação da **FATEC Registro**. A aplicação permite criar, gerenciar e participar de eleições internas ou públicas, garantindo segurança, autenticidade e integridade dos votos.
 
